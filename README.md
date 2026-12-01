@@ -28,12 +28,12 @@
 <p><sup>†</sup> Equal contribution &ensp; <sup>‡</sup> Project lead &ensp; <sup>✉</sup> Corresponding author</p>
 
 <p>
-  <a href="#citation"><img src="https://img.shields.io/badge/arXiv-pending-b31b1b" alt="arXiv — link pending"></a>
+  <a href="https://arxiv.org/abs/2611.41909"><img src="https://img.shields.io/badge/arXiv-2611.41909-b31b1b" alt="arXiv: 2611.41909"></a>
   <a href="https://hjrphoebus.github.io/Semantic-Forcing/"><img src="https://img.shields.io/badge/Project-Page-426b9b" alt="Project page"></a>
   <a href="https://github.com/KlingAIResearch/Semantic-Forcing/stargazers"><img src="https://img.shields.io/github/stars/KlingAIResearch/Semantic-Forcing?style=social" alt="GitHub stars"></a>
 </p>
 
-<p>🔥 Watch video demonstrations and qualitative comparisons on our <a href="https://hjrphoebus.github.io/Semantic-Forcing/"><strong>project page</strong></a>.</p>
+<p>🔥 For more video results, visit our <a href="https://hjrphoebus.github.io/Semantic-Forcing/"><strong>project page</strong></a>.</p>
 <p>🙏 If you find our work helpful, please consider giving us a ⭐ star.</p>
 
 </div>
@@ -46,7 +46,7 @@ Semantic Forcing couples an **autoregressive LM planner** for online visual sema
 
 ## 📰 News
 
-- **[2026.12.01]** We release our paper and [project page](https://hjrphoebus.github.io/Semantic-Forcing/).
+- **[2026.12.01]** We release our [paper](https://arxiv.org/abs/2611.41909) and [project page](https://hjrphoebus.github.io/Semantic-Forcing/).
 
 ## 📝 TODO
 
@@ -64,5 +64,13 @@ We thank [**Wan2.1**](https://github.com/Wan-Video/Wan2.1) and [**Wan2.2**](http
 ## 🔖 Citation
 
 ```bibtex
-% BibTeX to be added.
+@misc{he2026semanticforcing,
+  title={Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation},
+  author={Xu He and Runqi Wang and Hejia Chen and Jiaming Zhang and Haoxian Zhang and Songlin Tang and Changyuan Zheng and Yifan Xu and Minghong Cai and Liyang Chen and Yiran Qiao and Pengfei Wan and Zhiyong Wu},
+  year={2026},
+  eprint={2611.41909},
+  archivePrefix={arXiv},
+  primaryClass={cs.CV},
+  url={https://arxiv.org/abs/2611.41909},
+}
 ```
