@@ -30,7 +30,7 @@
 <p>
   <a href="https://arxiv.org/abs/2611.41909"><img src="https://img.shields.io/badge/arXiv-2611.41909-b31b1b" alt="arXiv: 2611.41909"></a>
   <a href="https://hjrphoebus.github.io/Semantic-Forcing/"><img src="https://img.shields.io/badge/Project-Page-426b9b" alt="Project page"></a>
-  <a href="https://github.com/KlingAIResearch/Semantic-Forcing/stargazers"><img src="https://img.shields.io/github/stars/KlingAIResearch/Semantic-Forcing?style=social&amp;v=2" alt="GitHub stars"></a>
+  <a href="https://github.com/KlingAIResearch/Semantic-Forcing"><img src="https://img.shields.io/github/stars/KlingAIResearch/Semantic-Forcing?style=social&amp;v=2" alt="GitHub stars"></a>
 </p>
 
 <p>🔥 For more video results, visit our <a href="https://hjrphoebus.github.io/Semantic-Forcing/"><strong>project page</strong></a>.</p>
