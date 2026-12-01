@@ -53,7 +53,6 @@ Semantic Forcing couples an **autoregressive LM planner** for online visual sema
 - [x] Paper and project page
 - [ ] Data curation and annotation pipeline
 - [ ] EventVid dataset
-- [ ] Training and inference code, and model weights
 
 ## 🙏 Acknowledgments
 
